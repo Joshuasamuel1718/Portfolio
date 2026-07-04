@@ -1,0 +1,8 @@
+body {
+  margin: 0;
+  background-color: #0b1120;
+}
+#root {
+  width: 100%;
+  max-width: 100%;
+}
